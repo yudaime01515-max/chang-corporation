@@ -915,3 +915,21 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em}
 @media (max-width:980px){.ben-bar{grid-template-columns:1fr 1fr;margin-top:-30px}.bb:nth-child(3){border-left:0}.bb:nth-child(n+3){border-top:1px solid var(--line)}}
 @media (max-width:560px){.ben-bar{grid-template-columns:1fr}.bb + .bb{border-left:0;border-top:1px solid var(--line)}.bb{padding:16px 18px}}
 .home-about .wrap.bar-wrap{max-width:var(--w);padding:0 24px;margin:0 auto}
+
+/* ---------- Inicio: categorías con foto y operadores ---------- */
+.home-cats{grid-template-columns:repeat(4,1fr);margin-top:0}
+.home-cats .cat-art{height:190px;background:#0c1a13}
+.home-cats .cat-art img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.home-cats .cat:hover .cat-art img{transform:scale(1.05)}
+.home-cats .cat-b{text-align:left;padding:16px 18px 18px}
+.ops{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.op{display:flex;align-items:center;gap:18px;padding:22px 24px;border-radius:var(--r2);color:#fff;transition:transform .25s}
+.op:hover{transform:translateY(-3px)}
+.op img{height:46px;width:auto;background:#fff;border-radius:12px;padding:8px 12px;flex:none}
+.op b{display:block;font-family:var(--head);font-size:1.15rem}
+.op small{opacity:.85}
+.op > .ico,.op > span:last-child{margin-left:auto;font-size:1.3rem}
+.op-claro{background:linear-gradient(135deg,#e3262f,#a3120c)}
+.op-bitel{background:linear-gradient(135deg,#ffd100,#f2b600);color:var(--bitelb)}
+@media (max-width:900px){.home-cats{grid-template-columns:repeat(2,1fr)}.ops{grid-template-columns:1fr}}
+@media (max-width:520px){.home-cats .cat-art{height:130px}.op{padding:18px}.op img{height:38px}}
