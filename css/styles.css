@@ -937,3 +937,4 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em}
 .mega .mi-ph{width:64px;height:52px;border-radius:12px;overflow:hidden;flex:none;background:var(--bg)}
 .mega .mi-ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
 .mega a.mi:hover .mi-ph img{transform:scale(1.08)}
+.mega .mi-ph img[src*="productos"]{object-fit:contain;background:#fff;padding:4px}
