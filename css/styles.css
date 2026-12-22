@@ -933,3 +933,7 @@ h1,h2,h3,h4{font-family:var(--head);line-height:1.12;letter-spacing:-.02em}
 .op-bitel{background:linear-gradient(135deg,#ffd100,#f2b600);color:var(--bitelb)}
 @media (max-width:900px){.home-cats{grid-template-columns:repeat(2,1fr)}.ops{grid-template-columns:1fr}}
 @media (max-width:520px){.home-cats .cat-art{height:130px}.op{padding:18px}.op img{height:38px}}
+/* Menú Tienda con fotos */
+.mega .mi-ph{width:64px;height:52px;border-radius:12px;overflow:hidden;flex:none;background:var(--bg)}
+.mega .mi-ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.mega a.mi:hover .mi-ph img{transform:scale(1.08)}
