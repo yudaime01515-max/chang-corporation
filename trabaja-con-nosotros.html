@@ -48,8 +48,8 @@
 </div></section>
 <section class="sec" id="postula"><div class="wrap"><div class="apply">
   <div class="apply-l rv"><img src="img/icono-a-blanco.png" alt=""><h3>Envíanos tu CV</h3><p>Completa el formulario y adjunta tu CV. Nos pondremos en contacto contigo.</p></div>
-  <form class="form rv d1" name="postulaciones" method="POST" action="gracias.html" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data">
-    <input type="hidden" name="form-name" value="postulaciones"><p class="sr"><label>No llenar: <input name="bot-field"></label></p>
+  <form class="form rv d1" name="postulaciones" id="f-postulaciones" method="POST" action="https://formsubmit.co/changcorporationsac@gmail.com" enctype="multipart/form-data">
+    <input type="hidden" name="_subject" value="Nueva postulación desde la web"><input type="hidden" name="_next" value="https://yudaime01515-max.github.io/chang-corporation/gracias.html"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><p class="sr"><label>No llenar: <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
     <h3>Postula aquí</h3><p>Los campos con <b style="color:var(--red)">*</b> son obligatorios.</p>
     <div class="fld"><label>Nombre completo <i>*</i></label><input name="nombre" required placeholder="Ej. Juan Pérez García"></div>
     <div class="f-row"><div class="fld"><label>Edad <i>*</i></label><input name="edad" type="number" min="18" max="70" required placeholder="Ej. 25"></div><div class="fld"><label>Teléfono / WhatsApp <i>*</i></label><input name="telefono" type="tel" required placeholder="Ej. 987 654 321"></div></div>
@@ -71,6 +71,15 @@
 <script src="js/app.js"></script>
 <script>
 document.addEventListener('change',e=>{if(e.target.id!=='puesto')return;const o=/^Otro/.test(e.target.value),w=document.getElementById('otroWrap'),i=document.getElementById('otroPuesto');w.hidden=!o;i.required=o;if(o)i.focus();});
+</script>
+<script>
+(function(){var f=document.getElementById('f-postulaciones');if(!f)return;
+f.addEventListener('submit',function(){
+ var t='*Nueva postulación* (desde la página web)\n';
+ new FormData(f).forEach(function(v,k){ if(k.charAt(0)==='_'||v instanceof File||!String(v).trim())return; t+='• '+k.replace(/_/g,' ')+': '+v+'\n'; });
+ if(f.querySelector('input[type=file]')&&f.querySelector('input[type=file]').files.length)t+='• CV: enviado al correo\n';
+ window.open('https://wa.me/51994378096?text='+encodeURIComponent(t),'_blank');
+});})();
 </script>
 </body>
 </html>
