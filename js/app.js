@@ -532,7 +532,7 @@
       el.innerHTML = VACANTES.map(v => `<article class="vac rv"><div class="vac-hd"><span class="vac-ic">${ic(v.icon)}</span><div><span class="area">${v.area}</span><h3>${v.puesto}</h3></div></div>
         <div class="meta">${ic("pin")}${CONFIG.ciudad}</div><div class="meta">${ic("calendar")}Experiencia: ${v.exp}</div><div class="meta">${ic("clock")}Horario: ${v.horario}</div><p>${v.desc}</p>
         <a class="btn btn-g btn-sm btn-block" href="#postula" data-puesto="${v.puesto}">Postular ahora ${ic("arrow")}</a></article>`).join("");
-      const sel = $("#puesto"); if (sel) sel.innerHTML = `<option value="">Selecciona una opción</option>` + VACANTES.map(v => `<option>${v.puesto}</option>`).join("") + `<option>Otro / Enviar CV para futuras vacantes</option>`;
+      const sel = $("#puesto"); if (sel) sel.innerHTML = `<option value="">Selecciona una opción</option>` + VACANTES.map(v => `<option>${v.puesto}</option>`).join("") + `<option>Diseño web y marketing digital</option>` + `<option>Otros (escribe el puesto)</option>`;
     });
     $$("[data-hours]").forEach(el => el.innerHTML = CONFIG.horario.map(h => `<li>${ic("clock")}<span><b>${h.dias}</b>${h.horas}</span></li>`).join(""));
     $$("[data-map]").forEach(el => el.src = `https://www.google.com/maps?q=${encodeURIComponent(CONFIG.mapaBusqueda)}&output=embed`);
