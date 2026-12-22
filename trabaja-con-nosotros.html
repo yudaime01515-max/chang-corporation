@@ -55,6 +55,7 @@
     <div class="f-row"><div class="fld"><label>Edad <i>*</i></label><input name="edad" type="number" min="18" max="70" required placeholder="Ej. 25"></div><div class="fld"><label>Teléfono / WhatsApp <i>*</i></label><input name="telefono" type="tel" required placeholder="Ej. 987 654 321"></div></div>
     <div class="fld"><label>Correo electrónico <i>*</i></label><input name="correo" type="email" required placeholder="ejemplo@gmail.com"></div>
     <div class="fld"><label>Puesto de interés <i>*</i></label><select name="puesto" id="puesto" required></select></div>
+    <div class="fld" id="otroWrap" hidden><label for="otroPuesto">¿Qué puesto te interesa? <i>*</i></label><input type="text" name="otro_puesto" id="otroPuesto" placeholder="Ej. Cajero, técnico, almacén…"></div>
     <div class="fld"><label class="file"><span data-ic="upload"></span><span><b>Adjunta tu CV</b><small>PDF, DOC o DOCX (máx. 5 MB)</small></span><input type="file" name="cv" accept=".pdf,.doc,.docx"></label></div>
     <button class="btn btn-g btn-block" type="submit"><span data-ic="send"></span>Enviar postulación</button>
   </form>
@@ -68,5 +69,8 @@
 <div id="site-footer"></div>
 <script src="js/data.js"></script>
 <script src="js/app.js"></script>
+<script>
+document.addEventListener('change',e=>{if(e.target.id!=='puesto')return;const o=/^Otro/.test(e.target.value),w=document.getElementById('otroWrap'),i=document.getElementById('otroPuesto');w.hidden=!o;i.required=o;if(o)i.focus();});
+</script>
 </body>
 </html>
