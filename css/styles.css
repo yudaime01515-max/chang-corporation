@@ -960,3 +960,4 @@ details.step[open]{border-color:var(--g);box-shadow:0 0 0 3px var(--gl)}
 .bp small{color:var(--mut);font-size:.82rem}
 @media (max-width:900px){.ben-ph{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.bp img{height:120px}}
+.fld[hidden]{display:none!important}
