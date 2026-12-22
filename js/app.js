@@ -214,7 +214,7 @@
       { label: "Celulares", sub: "Smartphones de las mejores marcas", icon: "phone", href: "celulares.html", pid: "celulares", img: "img/fotos/cat-celulares.jpg" },
       { label: "Accesorios", sub: "Audífonos, cargadores, cases y más", icon: "headphones", href: "accesorios.html", pid: "accesorios", img: "img/fotos/cat-accesorios.jpg" },
       { label: "Hogar", sub: "Electrodomésticos, TVs, cocina y más", icon: "tv", href: "hogar.html", pid: "hogar", img: "img/fotos/cat-hogar.jpg" },
-      { label: "Outlet", sub: "Productos en oferta", icon: "tag", href: "promociones.html", img: "img/fotos/sc-tv.jpg" }
+      { label: "Outlet", sub: "Productos en oferta", icon: "tag", href: "promociones.html", img: "img/productos/buds6.webp" }
     ]},
     { id: "operadores", label: "Operadores", icon: "signal", items: [
       { label: "Claro", sub: "Distribuidor autorizado", icon: "antenna", href: "claro.html", cls: "ic-claro", pid: "claro" },
