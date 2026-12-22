@@ -211,10 +211,10 @@
   const NAV = [
     { id: "inicio", label: "Inicio", icon: "home", href: "index.html" },
     { id: "tienda", label: "Tienda", icon: "cart", wide: true, items: [
-      { label: "Celulares", sub: "Smartphones de las mejores marcas", icon: "phone", href: "celulares.html", pid: "celulares" },
-      { label: "Accesorios", sub: "Audífonos, cargadores, cases y más", icon: "headphones", href: "accesorios.html", pid: "accesorios" },
-      { label: "Hogar", sub: "Electrodomésticos, TVs, cocina y más", icon: "tv", href: "hogar.html", pid: "hogar" },
-      { label: "Outlet", sub: "Productos en oferta", icon: "tag", href: "promociones.html" }
+      { label: "Celulares", sub: "Smartphones de las mejores marcas", icon: "phone", href: "celulares.html", pid: "celulares", img: "img/fotos/cat-celulares.jpg" },
+      { label: "Accesorios", sub: "Audífonos, cargadores, cases y más", icon: "headphones", href: "accesorios.html", pid: "accesorios", img: "img/fotos/cat-accesorios.jpg" },
+      { label: "Hogar", sub: "Electrodomésticos, TVs, cocina y más", icon: "tv", href: "hogar.html", pid: "hogar", img: "img/fotos/cat-hogar.jpg" },
+      { label: "Outlet", sub: "Productos en oferta", icon: "tag", href: "promociones.html", img: "img/fotos/sc-tv.jpg" }
     ]},
     { id: "operadores", label: "Operadores", icon: "signal", items: [
       { label: "Claro", sub: "Distribuidor autorizado", icon: "antenna", href: "claro.html", cls: "ic-claro", pid: "claro" },
@@ -245,7 +245,7 @@
   };
 
   function header() {
-    const megaItems = it => it.map(i => `<a class="mi" href="${i.href}" ${i.ext ? 'target="_blank" rel="noopener"' : ""}><span class="mi-ic ${i.cls || ""}">${ic(i.icon)}</span><span><b>${i.label}</b><small>${i.sub}</small></span>${ic("right", "chev-r")}</a>`).join("");
+    const megaItems = it => it.map(i => `<a class="mi" href="${i.href}" ${i.ext ? 'target="_blank" rel="noopener"' : ""}>${i.img ? `<span class="mi-ph"><img src="${i.img}" alt="" loading="lazy"></span>` : `<span class="mi-ic ${i.cls || ""}">${ic(i.icon)}</span>`}<span><b>${i.label}</b><small>${i.sub}</small></span>${ic("right", "chev-r")}</a>`).join("");
     const navHTML = NAV.map(n => n.items
       ? `<li class="nav-item"><a class="nav-link ${isActive(n.id) ? "active" : ""}" href="${n.items[0].href}" aria-haspopup="true">${ic(n.icon)}${n.label}${ic("down", "chev")}</a>
          <div class="mega ${n.wide ? "wide" : ""}"><div>${megaItems(n.items)}</div>${n.wide ? `<div class="mega-promo"><div class="mp-art ph"><img src="img/fotos/cat-celulares.jpg" alt=""></div><small>NUEVO</small><h4>Samsung Galaxy A57 5G</h4><a class="btn btn-g btn-sm" href="celulares.html">Ver celulares ${ic("arrow")}</a></div>` : ""}</div></li>`
