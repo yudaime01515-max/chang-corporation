@@ -1005,3 +1005,10 @@ main,.sec,.sec-gray,.home-about,.home-about .about2,.home-about .ab2-l,.about2::
 .btn-g,.bb-ic{background:linear-gradient(110deg,#005bff,#00baff);box-shadow:0 0 18px #008cff77;color:#fff}
 .hero .slide-bg.photo::after{background:radial-gradient(ellipse at 72% 100%,transparent 0 28%,#00c8ff55 29%,transparent 32%),radial-gradient(ellipse at 5% 10%,transparent 0 35%,#9a40ff66 36%,transparent 40%);pointer-events:none}
 @media(prefers-reduced-motion:reduce){.pc-art img,.pc-art svg{animation:none}}
+
+
+/* Chang green neon identity */
+.brand{background:transparent!important;border:1px solid #36ff98;border-radius:12px;box-shadow:0 0 14px #24ff8066,inset 0 0 12px #24ff8022}
+.brand .b-ico,.brand .b-txt{color:#57ff9f;filter:drop-shadow(0 0 5px #20ff88)}
+.home-about .ab2-photo{outline:1px solid #42ff98;box-shadow:0 0 25px #20ff8055}
+.home-about .about2{border:1px solid #28e88a;box-shadow:0 0 24px #20ff8033}
