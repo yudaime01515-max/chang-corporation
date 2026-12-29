@@ -1035,3 +1035,12 @@ main,.sec,.sec-gray,.home-about,.home-about .about2,.home-about .ab2-l,.about2::
 .home-cats .cat-art::after{display:none}
 .pj-card,.pj-chip{background:#102440;border:1px solid #31578a;color:#eaf4ff}
 .pj-card small,.pj-chip small{color:#d9e8ff}
+
+/* Dark contact and FAQ surfaces */
+.cc,.form,.faq details,.cb,.cb.me{background:linear-gradient(145deg,#102749,#08182f);color:#edf5ff;border:1px solid #294b75;box-shadow:0 0 14px #008cff20}
+.cc-top .cc-ic,.cc-top .cc-ic.wa{background:#65ed18;color:#07170a;box-shadow:0 0 14px #65ed1844}
+.cc-top small,.form>p,.faq .ans{color:#c4d8ef}
+.fld input,.fld select,.fld textarea{background:#091a32;color:#edf5ff;border-color:#36577e;color-scheme:dark}
+.fld input::placeholder,.fld textarea::placeholder{color:#a9bfdf}
+.faq summary .ico,.cb .ico{color:#80ff32}
+.faq details[open],.faq details:focus-within{border-color:#65ed18;box-shadow:0 0 14px #65ed1833}
