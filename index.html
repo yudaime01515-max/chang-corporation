@@ -16,7 +16,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Montserrat:ital,wght@0,600;0,700;0,800;0,900;1,900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
-</head>
+<style>
+.hero .chang-showcase{isolation:isolate;min-width:0;min-height:260px;position:relative;background:radial-gradient(ellipse,#0b2748bb,transparent 72%)}
+.hero .chang-showcase img{position:absolute;width:42%;height:78%;object-fit:contain;filter:drop-shadow(0 0 13px #25ff94) drop-shadow(0 15px 12px #000);animation:changFloat 4s ease-in-out infinite;mix-blend-mode:normal}
+.hero .chang-showcase img:nth-of-type(1){left:0;transform:rotate(-15deg) scale(.85);animation-delay:-1s}
+.hero .chang-showcase img:nth-of-type(2){left:29%;z-index:2}
+.hero .chang-showcase img:nth-of-type(3){right:0;transform:rotate(15deg) scale(.85);animation-delay:-2s}
+.chang-orbit{position:absolute;inset:55% 0 9%;border:3px solid #4affb1;border-radius:50%;transform:rotate(-12deg);box-shadow:0 0 10px #baffed,0 0 30px #00ff92,0 0 65px #007cff;z-index:3;pointer-events:none}
+.home-cats a[href="servicio-tecnico.html"] .cat-art::after{display:none}
+.home-cats a[href="servicio-tecnico.html"] .cat-art img{animation:none;object-fit:cover;padding:0}
+.pc-art::before{border-color:#54ffad;box-shadow:0 0 10px #c1ffde,0 0 20px #00ff92,0 0 36px #008cff}
+@media(prefers-reduced-motion:reduce){.hero .chang-showcase img{animation:none}}
+</style></head>
 <body data-page="inicio">
 <div class="loader"><img src="img/icono-a.png" alt=""></div>
 <div id="site-header"></div>
@@ -30,7 +41,7 @@
       <div class="s-feats"><div><span data-ic="shield"></span><span>Productos<br>100% originales</span></div><div><span data-ic="truck"></span><span>Envíos rápidos<br>en Pucallpa y Ucayali</span></div><div><span data-ic="gear"></span><span>Garantía<br>oficial</span></div><div><span data-ic="headset"></span><span>Asesoría<br>personalizada</span></div></div>
       <div class="s-btns"><a class="btn btn-g" href="promociones.html">Ver promociones <span data-ic="arrow"></span></a><a class="btn btn-o" data-wa=""><span data-ic="wa"></span>Escríbenos</a></div>
     </div>
-    <div class="s-art"></div>
+    <div class="s-art chang-showcase" aria-hidden="true"><div class="chang-orbit"></div><img src="img/productos/honor-x7c-de-256-gb.webp" alt=""><img src="img/productos/sangung-a17-de-256-gb.webp" alt=""><img src="img/productos/redmi15c.webp" alt=""></div>
   </div></div>
 
   <div class="slide"><div class="slide-bg photo fit" style="background-image:url(img/fotos/hero-hogar.jpg);background-color:#0f2418"></div><div class="wrap">
