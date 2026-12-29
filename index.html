@@ -58,6 +58,9 @@
 @media(max-width:980px){.hero .chang-home .wrap{padding-bottom:75px;gap:12px}.hero .chang-home .home-magic{height:250px}}
 @media(max-width:480px){.hero .chang-home .home-magic{height:205px}}
 @media(prefers-reduced-motion:reduce){.home-magic-photo{animation:none}}
+.home-cats .cat-art.clean-category{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;background:radial-gradient(ellipse at center,#193654,#0b1c39);box-sizing:border-box}
+.home-cats .cat-art.clean-category img{flex:1 1 0;min-width:0;width:0;height:100%;max-height:100%;object-fit:contain;padding:0;filter:none!important;mix-blend-mode:normal!important;animation:none!important;transform:none!important;border-radius:8px}
+.home-cats .cat-art.clean-category::after{display:none}
 </style></head>
 <body data-page="inicio">
 <div class="loader"><img src="img/icono-a.png" alt=""></div>
@@ -118,9 +121,9 @@
 <section class="sec-sm" id="categorias"><div class="wrap">
   <div class="sec-hd rv"><div><h2>¿Qué estás buscando?</h2><p>Elige una categoría y mira precios al toque.</p></div></div>
   <div class="cats home-cats">
-    <a class="cat rv" href="celulares.html"><div class="cat-art"><img src="img/fotos/cat-celulares.jpg" alt="" loading="lazy"></div><div class="cat-b"><h3>Celulares</h3><small>Samsung, Honor, Redmi, Motorola y más</small><span class="link-more">Ver celulares <span data-ic="arrow"></span></span></div></a>
-    <a class="cat rv d1" href="accesorios.html"><div class="cat-art"><img src="img/fotos/cat-accesorios.jpg" alt="" loading="lazy"></div><div class="cat-b"><h3>Accesorios</h3><small>Audífonos, cargadores, cases y smartwatch</small><span class="link-more">Ver accesorios <span data-ic="arrow"></span></span></div></a>
-    <a class="cat rv d2" href="hogar.html"><div class="cat-art"><img src="img/fotos/cat-hogar.jpg" alt="" loading="lazy"></div><div class="cat-b"><h3>Hogar</h3><small>Televisores, línea blanca y cocina</small><span class="link-more">Ver hogar <span data-ic="arrow"></span></span></div></a>
+    <a class="cat rv" href="celulares.html"><div class="cat-art clean-category"><img src="img/productos/honor-x7c-de-256-gb.webp" alt="" loading="lazy"><img src="img/productos/sangung-a17-de-256-gb.webp" alt="" loading="lazy"></div><div class="cat-b"><h3>Celulares</h3><small>Samsung, Honor, Redmi, Motorola y más</small><span class="link-more">Ver celulares <span data-ic="arrow"></span></span></div></a>
+    <a class="cat rv d1" href="accesorios.html"><div class="cat-art clean-category"><img src="img/productos/jbl520.webp" alt="" loading="lazy"><img src="img/productos/airp.webp" alt="" loading="lazy"><img src="img/productos/anker.webp" alt="" loading="lazy"></div><div class="cat-b"><h3>Accesorios</h3><small>Audífonos, cargadores, cases y smartwatch</small><span class="link-more">Ver accesorios <span data-ic="arrow"></span></span></div></a>
+    <a class="cat rv d2" href="hogar.html"><div class="cat-art clean-category"><img src="img/productos/mabe250.webp" alt="" loading="lazy"><img src="img/productos/miray.webp" alt="" loading="lazy"></div><div class="cat-b"><h3>Hogar</h3><small>Televisores, línea blanca y cocina</small><span class="link-more">Ver hogar <span data-ic="arrow"></span></span></div></a>
     <a class="cat rv d3" href="servicio-tecnico.html"><div class="cat-art"><img src="img/fotos/cat-servicio.jpg" alt="" loading="lazy"></div><div class="cat-b"><h3>Servicio técnico</h3><small>Pantallas, baterías y reparaciones</small><span class="link-more">Ver servicios <span data-ic="arrow"></span></span></div></a>
   </div>
 </div></section>
