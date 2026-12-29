@@ -22,6 +22,18 @@ body[data-page="servicio"] .subcats .sc:hover,body[data-page="servicio"] .subcat
 body[data-page="servicio"] .subcats .sc-art{color:#70f516;background:transparent}
 body[data-page="servicio"] .subcats .sc-art img{mix-blend-mode:normal!important;opacity:1;object-fit:contain}
 </style>
+<style>
+body[data-page="servicio"] .subcats .sc{color:#a4ff66}
+body[data-page="servicio"] .subcats .sc-art img{filter:drop-shadow(0 7px 6px #0008);animation:serviceFloat 4s ease-in-out infinite}
+body[data-page="servicio"] [data-services] .svc{background:#102440;color:#e8f1ff;border:1px solid #31547b;overflow:hidden}
+body[data-page="servicio"] [data-services] .svc-art{background:radial-gradient(ellipse at center,#21477b,#0b1b36);color:#70f516}
+body[data-page="servicio"] [data-services] .svc-art img{object-fit:contain!important;inset:8%!important;width:84%!important;height:84%!important;filter:drop-shadow(0 9px 8px #0008)}
+body[data-page="servicio"] [data-services] .svc-b{background:#102440;color:#e8f1ff}
+body[data-page="servicio"] [data-services] .svc h3,body[data-page="servicio"] [data-services] .svc .from b,body[data-page="servicio"] [data-services] .svc li .ico{color:#70f516}
+body[data-page="servicio"] [data-services] .svc li,body[data-page="servicio"] [data-services] .svc .from{color:#dce9f9}
+@keyframes serviceFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){body[data-page="servicio"] .subcats .sc-art img{animation:none}}
+</style>
 </head>
 <body data-page="servicio">
 <div class="loader"><img src="img/icono-a.png" alt=""></div>
