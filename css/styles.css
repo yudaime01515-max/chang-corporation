@@ -1060,3 +1060,10 @@ main,.sec,.sec-gray,.home-about,.home-about .about2,.home-about .ab2-l,.about2::
 .hero .chang-showcase img{opacity:1!important;mix-blend-mode:normal!important;z-index:2;filter:drop-shadow(0 12px 8px #0008)!important}
 .hero .chang-showcase .chang-orbit{z-index:0;inset:68% 0 5%;opacity:.85}
 @media(max-width:720px){.pc-art img{max-height:120px}}
+
+/* Home news: dark cards, original photography preserved */
+#novedades .nw{background:#102743!important;color:#f4f8ff!important;border-color:#25486a!important;}
+#novedades .nw-art{background:#0b203b!important;}
+#novedades .nw b{color:#f4f8ff!important;}
+#novedades .nw p{color:#c3d5e9!important;}
+#novedades .nw .link-more{color:#80ff32!important;}
