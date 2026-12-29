@@ -1044,3 +1044,10 @@ main,.sec,.sec-gray,.home-about,.home-about .about2,.home-about .ab2-l,.about2::
 .fld input::placeholder,.fld textarea::placeholder{color:#a9bfdf}
 .faq summary .ico,.cb .ico{color:#80ff32}
 .faq details[open],.faq details:focus-within{border-color:#65ed18;box-shadow:0 0 14px #65ed1833}
+
+/* Preserve original product colors and separate lighting from photography */
+.pc-art{background:radial-gradient(ellipse at 50% 85%,#15365c,#09182e 75%)}
+.pc-art::after{display:none}
+.pc-art::before{opacity:.55;bottom:8%;height:18%}
+.pc-art img,.pc-art svg{opacity:1!important;mix-blend-mode:normal!important;filter:drop-shadow(0 9px 5px #0009)!important;isolation:isolate}
+.pc-price b,.pc-price b.off{color:#80ff32}
