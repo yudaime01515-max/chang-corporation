@@ -48,6 +48,16 @@
 .hero .chang-credit .credit-partner{font-size:1.04rem;font-weight:600;color:#e4efff;gap:14px;flex-wrap:wrap}
 .hero .chang-credit .credit-partner img{width:124px}
 @media(prefers-reduced-motion:reduce){.hero .chang-credit .credit-devices img{animation:none}}
+
+.hero .chang-home .slide-bg{background:radial-gradient(ellipse at 76% 48%,#23475a,#11253b 40%,#091426 78%)}
+.hero .chang-home .slide-bg::before,.hero .chang-home .slide-bg::after{display:none}
+.hero .chang-home .home-magic{height:clamp(250px,29vw,430px);min-width:0;isolation:isolate}
+.home-magic-photo{position:absolute;inset:0;background:url(img/fotos/hero-hogar.jpg) right center/contain no-repeat;mask-image:radial-gradient(ellipse at 58% 53%,#000 45%,#000d 63%,transparent 86%);animation:homeMagicFloat 6s ease-in-out infinite;filter:drop-shadow(0 12px 15px #0007)}
+.home-magic-orbit{position:absolute;left:9%;right:9%;bottom:8%;height:17%;border:2px solid #68eac4;border-radius:50%;transform:rotate(-5deg);box-shadow:0 0 12px #62e8c8,0 0 28px #168dff88,inset 0 0 18px #24cfa955;pointer-events:none}
+@keyframes homeMagicFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(max-width:980px){.hero .chang-home .wrap{padding-bottom:75px;gap:12px}.hero .chang-home .home-magic{height:250px}}
+@media(max-width:480px){.hero .chang-home .home-magic{height:205px}}
+@media(prefers-reduced-motion:reduce){.home-magic-photo{animation:none}}
 </style></head>
 <body data-page="inicio">
 <div class="loader"><img src="img/icono-a.png" alt=""></div>
@@ -65,7 +75,7 @@
     <div class="s-art chang-showcase" aria-hidden="true"><div class="chang-orbit"></div><img src="img/productos/honor-x7c-de-256-gb.webp" alt=""><img src="img/productos/sangung-a17-de-256-gb.webp" alt=""><img src="img/productos/redmi15c.webp" alt=""></div>
   </div></div>
 
-  <div class="slide"><div class="slide-bg photo fit" style="background-image:url(img/fotos/hero-hogar.jpg);background-color:#0f2418"></div><div class="wrap">
+  <div class="slide chang-home"><div class="slide-bg"></div><div class="wrap">
     <div class="reveal-s">
       <div class="s-eyebrow">Hogar y línea blanca</div>
       <h1 class="s-title long">Tu hogar también <em>con lo mejor</em></h1>
@@ -73,7 +83,7 @@
       <div class="s-feats"><div><span data-ic="tv"></span><span>Smart TV<br>4K UHD</span></div><div><span data-ic="fridge"></span><span>Línea<br>blanca</span></div><div><span data-ic="pot"></span><span>Cocina y<br>electro</span></div><div><span data-ic="card"></span><span>Pago al contado<br>o con tarjeta</span></div></div>
       <div class="s-btns"><a class="btn btn-g" href="hogar.html">Ver productos <span data-ic="arrow"></span></a><a class="btn btn-o" href="promociones.html">Ver ofertas</a></div>
     </div>
-    <div class="s-art"></div>
+    <div class="s-art home-magic" aria-hidden="true"><div class="home-magic-photo"></div><div class="home-magic-orbit"></div></div>
   </div></div>
 
   <div class="slide chang-credit"><div class="slide-bg"></div><div class="wrap">
