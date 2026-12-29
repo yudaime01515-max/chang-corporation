@@ -571,7 +571,7 @@
 /* Product-only exterior background cleanup; original files remain untouched. */
 (() => {
  const cache=new Map();
- const eligible=im=>{try{const u=new URL(im.currentSrc||im.src,location.href);return u.origin===location.origin&&u.pathname.includes('/img/productos/');}catch{return false;}};
+ const eligible=im=>{try{const u=new URL(im.currentSrc||im.src,location.href);return u.origin===location.origin&&(u.pathname.includes('/img/productos/')||/\/img\/fotos\/cat-(accesorios|hogar)\.jpg$/i.test(u.pathname));}catch{return false;}};
  function clean(im){
  if(!eligible(im)||!im.complete||!im.naturalWidth)return;
  const src=im.currentSrc||im.src;
