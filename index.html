@@ -27,6 +27,17 @@
 .home-cats a[href="servicio-tecnico.html"] .cat-art img{animation:none;object-fit:cover;padding:0}
 .pc-art::before{border-color:#54ffad;box-shadow:0 0 10px #c1ffde,0 0 20px #00ff92,0 0 36px #008cff}
 @media(prefers-reduced-motion:reduce){.hero .chang-showcase img{animation:none}}
+.hero .chang-credit .slide-bg{background:radial-gradient(ellipse at 77% 45%,#234365 0%,#10233e 35%,#091426 75%)}
+.hero .chang-credit .slide-bg::before,.hero .chang-credit .slide-bg::after{display:none}
+.hero .chang-credit .s-title em{background:none;color:#a9c9ee;-webkit-text-fill-color:#a9c9ee;font-style:normal}
+.hero .chang-credit .credit-art{height:auto;min-width:0;flex-direction:column;gap:18px;padding:24px 12px}
+.credit-devices{display:flex;align-items:center;justify-content:center;width:100%;gap:12px;height:clamp(170px,23vw,320px)}
+.credit-devices img{width:30%;height:88%;object-fit:contain;filter:drop-shadow(0 12px 15px #0007)}
+.credit-devices img:nth-child(2){height:100%}
+.credit-partner{display:flex;align-items:center;justify-content:center;gap:12px;color:#b9c9dc;font-size:.8rem}
+.credit-partner img{width:95px;height:auto;object-fit:contain}
+@media(max-width:980px){.hero .chang-credit .wrap{padding-bottom:80px;gap:12px}.hero .chang-credit .credit-art{padding:8px 0}.credit-devices{height:220px;max-width:460px}}
+@media(max-width:480px){.credit-devices{height:175px;gap:6px}.hero .chang-credit .credit-art{gap:10px}}
 </style></head>
 <body data-page="inicio">
 <div class="loader"><img src="img/icono-a.png" alt=""></div>
@@ -55,15 +66,15 @@
     <div class="s-art"></div>
   </div></div>
 
-  <div class="slide"><div class="slide-bg photo fit" style="background-image:url(img/fotos/hero-payjoy.jpg);background-color:#1c1d1f"></div><div class="wrap">
+  <div class="slide chang-credit"><div class="slide-bg"></div><div class="wrap">
     <div class="reveal-s">
-      <div class="s-eyebrow">Crédito PayJoy</div>
+      <div class="s-eyebrow">Chang Corporation · Celulares</div>
       <h1 class="s-title long">Lleva tu celular <em>hoy mismo</em></h1>
       <p class="s-text">Al contado o con crédito PayJoy. Pagos semanales sujetos a evaluación, solo con tu DNI.</p>
       <div class="s-feats"><div><span data-ic="checkc"></span><span>Aprobación<br>rápida</span></div><div><span data-ic="calendar"></span><span>Pagos<br>semanales</span></div><div><span data-ic="phone"></span><span>Estrena<br>hoy</span></div><div><span data-ic="headset"></span><span>Te asesoramos<br>en tienda</span></div></div>
       <div class="s-btns"><a class="btn btn-g" data-wa="Hola, quiero información sobre el crédito PayJoy.">Quiero mi crédito <span data-ic="arrow"></span></a><a class="btn btn-o" href="celulares.html">Ver celulares</a></div>
     </div>
-    <div class="s-art"><div class="pj-card"><img src="img/logos/payjoy.png" alt="PayJoy"><small>Pagos semanales</small></div></div>
+    <div class="s-art credit-art"><div class="credit-devices"><img src="img/productos/honor-x7c-de-256-gb.webp" alt="Celular Honor"><img src="img/productos/sangung-a17-de-256-gb.webp" alt="Celular Samsung"><img src="img/productos/redmi15c.webp" alt="Celular Redmi"></div><div class="credit-partner"><span>Financiamiento con</span><img src="img/logos/payjoy.png" alt="PayJoy"></div></div>
   </div></div>
 </div>
 <div class="hero-ctrl"><button class="h-arrow h-prev" aria-label="Anterior"><span data-ic="left"></span></button><button class="h-arrow h-next" aria-label="Siguiente"><span data-ic="right"></span></button><div class="dots"></div></div>
