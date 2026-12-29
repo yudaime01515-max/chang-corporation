@@ -1051,3 +1051,12 @@ main,.sec,.sec-gray,.home-about,.home-about .about2,.home-about .ab2-l,.about2::
 .pc-art::before{opacity:.55;bottom:8%;height:18%}
 .pc-art img,.pc-art svg{opacity:1!important;mix-blend-mode:normal!important;filter:drop-shadow(0 9px 5px #0009)!important;isolation:isolate}
 .pc-price b,.pc-price b.off{color:#80ff32}
+
+/* Chang: luminous platform behind opaque floating product photos */
+.pc-art{background:radial-gradient(ellipse at 50% 65%,#25496b 0%,#122b49 48%,#09182e 85%);isolation:isolate}
+.pc-art::before,.pc:hover .pc-art::before,.pc:focus-within .pc-art::before{z-index:0;bottom:5%;height:16%;opacity:.9;border-color:#80ff32;box-shadow:0 0 8px #b9ff80,0 0 18px #65ed18,0 0 28px #008cff;pointer-events:none}
+.pc-art img,.pc-art svg{z-index:2;opacity:1!important;mix-blend-mode:normal!important;filter:drop-shadow(0 8px 6px #0008)!important}
+.pc-art img{max-width:92%;max-height:176px;object-fit:contain}
+.hero .chang-showcase img{opacity:1!important;mix-blend-mode:normal!important;z-index:2;filter:drop-shadow(0 12px 8px #0008)!important}
+.hero .chang-showcase .chang-orbit{z-index:0;inset:68% 0 5%;opacity:.85}
+@media(max-width:720px){.pc-art img{max-height:120px}}
