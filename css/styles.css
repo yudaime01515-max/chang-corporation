@@ -983,3 +983,25 @@ details.step[open]{border-color:var(--g);box-shadow:0 0 0 3px var(--gl)}
 .search form:focus-within{box-shadow:0 0 0 4px #2563eb22}
 a:focus-visible,button:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* Electric showroom */
+:root{--ink:#f4f8ff;--ink2:#d5e6ff;--mut:#a9bfdf;--line:#294c7c;--bg:#08162c;--g:#008dff;--g2:#0064e0;--g3:#72dcff;--gl:#142e55}
+html,body{background:#061124;color:var(--ink)}
+main,.sec,.sec-gray,.home-about,.home-about .about2,.home-about .ab2-l,.about2::before{background:linear-gradient(120deg,#061124,#10264b,#07162e);color:var(--ink)}
+.header,.ben-bar,.cat,.pc,.bp,.step,.brand-chip,.mega,.sugg{background:linear-gradient(145deg,#122b50,#08182f);color:var(--ink);border-color:#3266a4}
+.brand{background:#fff;border-radius:10px;padding:5px 9px}
+.search form{background:#172f53;border-color:#416aa0}
+.search input{color:#fff}
+.search input::placeholder{color:#a9bfdf}
+.cat,.pc,.bp{box-shadow:0 0 16px #008cff40,inset 0 0 14px #008cff15}
+.cat:hover,.pc:hover,.bp:hover{border-color:#66e4ff;box-shadow:0 0 24px #009dff99}
+.pc-art{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 70%,#1759a4,#102b55 45%,#07162d 80%)}
+.pc-art::before{content:"";position:absolute;z-index:-1;left:8%;right:8%;bottom:12%;height:26%;border:2px solid #8cf3ff;border-radius:50%;box-shadow:0 0 8px #fff,0 0 18px #00d5ff,0 0 35px #146bff,inset 0 0 16px #00baff;transform:rotate(-8deg)}
+.pc-art::after{content:"";position:absolute;z-index:-1;inset:5%;background:radial-gradient(ellipse,#23aaff66,transparent 65%);pointer-events:none}
+.pc-art img,.pc-art svg{position:relative;z-index:1;filter:drop-shadow(0 14px 8px #0009) drop-shadow(0 0 12px #38bfff99);animation:changFloat 4s ease-in-out infinite}
+@keyframes changFloat{0%,100%{translate:0 -4px}50%{translate:0 -12px}}
+.pc-price b,.pc-brand,.link-more{color:#73d8ff}
+.btn-g,.bb-ic{background:linear-gradient(110deg,#005bff,#00baff);box-shadow:0 0 18px #008cff77;color:#fff}
+.hero .slide-bg.photo::after{background:radial-gradient(ellipse at 72% 100%,transparent 0 28%,#00c8ff55 29%,transparent 32%),radial-gradient(ellipse at 5% 10%,transparent 0 35%,#9a40ff66 36%,transparent 40%);pointer-events:none}
+@media(prefers-reduced-motion:reduce){.pc-art img,.pc-art svg{animation:none}}
