@@ -57,5 +57,34 @@ body[data-page="accesorios"] .catalog .pc-art{background:#0d2038!important}
 <div id="site-footer"></div>
 <script src="js/data.js"></script>
 <script src="js/app.js"></script>
+<script>
+/* Limpieza visual local: conserva los archivos originales y los blancos interiores. */
+(()=>{
+ const selector='.phero-art img,.sc-art img,.catalog .pc-art img,.feat .f-art img';
+ const cache=new Map();
+ function clean(img){
+  if(img.dataset.changClean||!img.complete||!img.naturalWidth)return;
+  const src=img.currentSrc||img.src;
+  if(!src.includes('/img/productos/'))return;
+  img.dataset.changClean='1';
+  if(cache.has(src)){img.src=cache.get(src);return;}
+  try{
+   const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
+   const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(img,0,0);
+   const w=c.width,h=c.height,d=ctx.getImageData(0,0,w,h),p=d.data,n=w*h;
+   const seen=new Uint8Array(n),q=new Int32Array(n);let a=0,b=0;
+   function add(i){if(seen[i])return;seen[i]=1;const k=i*4,r=p[k],g=p[k+1],v=p[k+2];if(p[k+3]<8||(Math.min(r,g,v)>=246&&Math.max(r,g,v)-Math.min(r,g,v)<=9))q[b++]=i;}
+   for(let x=0;x<w;x++){add(x);add((h-1)*w+x);}
+   for(let y=0;y<h;y++){add(y*w);add(y*w+w-1);}
+   while(a<b){const i=q[a++],x=i%w;p[i*4+3]=0;if(x>0)add(i-1);if(x<w-1)add(i+1);if(i>=w)add(i-w);if(i<n-w)add(i+w);}
+   if(b){ctx.putImageData(d,0,0);const url=c.toDataURL('image/png');cache.set(src,url);img.src=url;}
+  }catch(e){/* Si no se puede procesar, conserva la foto original. */}
+ }
+ function scan(){document.querySelectorAll(selector).forEach(clean);}
+ document.addEventListener('load',e=>{if(e.target instanceof HTMLImageElement&&e.target.matches(selector))clean(e.target);},true);
+ new MutationObserver(scan).observe(document.querySelector('main'),{childList:true,subtree:true});
+ scan();
+})();
+</script>
 </body>
 </html>
