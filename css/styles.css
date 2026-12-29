@@ -1012,3 +1012,9 @@ main,.sec,.sec-gray,.home-about,.home-about .about2,.home-about .ab2-l,.about2::
 .brand .b-ico,.brand .b-txt{color:#57ff9f;filter:drop-shadow(0 0 5px #20ff88)}
 .home-about .ab2-photo{outline:1px solid #42ff98;box-shadow:0 0 25px #20ff8055}
 .home-about .about2{border:1px solid #28e88a;box-shadow:0 0 24px #20ff8033}
+
+/* Animated category displays */
+.home-cats .cat-art{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 70%,#174b86,#08182e)}
+.home-cats .cat-art img{position:relative;object-fit:contain;box-sizing:border-box;padding:12px;filter:drop-shadow(0 8px 10px #0009);animation:changFloat 4s ease-in-out infinite}
+.home-cats .cat-art::after{content:"";position:absolute;left:12%;right:12%;bottom:8%;height:18%;border:2px solid #83eaff;border-radius:50%;box-shadow:0 0 12px #00c8ff,0 0 22px #176cff;pointer-events:none;transform:rotate(-7deg)}
+@media(prefers-reduced-motion:reduce){.home-cats .cat-art img{animation:none}}
